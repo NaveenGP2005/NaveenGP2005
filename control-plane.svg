@@ -1,0 +1,51 @@
+<svg width="860" height="315" viewBox="0 0 860 315" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+    .bar { fill: #161b22; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 13px; }
+    .title { fill: #8b949e; font-size: 12px; }
+    .prompt { fill: #7ee787; font-weight: 700; }
+    .cmd { fill: #f0f6fc; font-weight: 700; }
+    .key { fill: #79c0ff; font-weight: 700; }
+    .val { fill: #c9d1d9; }
+    .ok { fill: #3fb950; font-weight: 700; }
+    .warn { fill: #d29922; font-weight: 700; }
+    .accent { fill: #d2a8ff; font-weight: 700; }
+    .dim { fill: #8b949e; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .cursor { animation: blink 1s infinite; fill: #7ee787; }
+    .dot { animation: pulse 2s infinite; fill: #3fb950; }
+  </style>
+
+  <rect x="1" y="1" width="858" height="313" rx="12" class="bg" />
+  <path d="M1 13C1 6.37258 6.37258 1 13 1H847C853.627 1 859 6.37258 859 13V38H1V13Z" class="bar" />
+  <line x1="1" y1="38" x2="859" y2="38" stroke="#30363d" stroke-width="1" />
+
+  <circle cx="22" cy="20" r="6" fill="#ff5f56" />
+  <circle cx="42" cy="20" r="6" fill="#ffbd2e" />
+  <circle cx="62" cy="20" r="6" fill="#27c93f" />
+
+  <text x="86" y="24" class="mono title">naveen@bengaluru-kind-cluster: ~ (zsh)</text>
+  <circle cx="696" cy="19.5" r="4.5" class="dot" />
+  <text x="708" y="24" class="mono ok" font-size="11.5">RECONCILING: HEALTHY</text>
+
+  <text x="26" y="68" class="mono">
+    <tspan class="prompt">$</tspan>
+    <tspan class="cmd"> kubectl describe engineer naveen-gopalakrishna-patil</tspan>
+  </text>
+
+  <text x="26" y="96" class="mono"><tspan class="key">Role:         </tspan><tspan class="val">Software Engineer | Cloud-Native &amp; Backend | AI/ML | Open Source</tspan></text>
+  <text x="26" y="118" class="mono"><tspan class="key">Namespace:    </tspan><tspan class="val">RIT Bengaluru · B.E. CSE (AI &amp; ML), 7th Sem (9.53 CGPA)</tspan></text>
+  <text x="26" y="140" class="mono"><tspan class="key">Guardrails:   </tspan><tspan class="val">Refuses to let LLMs run raw `kubectl patch` (opens a GitOps PR instead)</tspan></text>
+  <text x="26" y="162" class="mono"><tspan class="key">Readiness:    </tspan><tspan class="val">Passes when regression tests are green and DST midnight actually floors</tspan></text>
+
+  <text x="26" y="192" class="mono dim">Recent Cluster Events:</text>
+  <text x="26" y="214" class="mono"><tspan class="ok">  [MERGED] </tspan><tspan class="val">runtimeconditions/extensions#122 · Vendor-neutral object storage (36 comments)</tspan></text>
+  <text x="26" y="236" class="mono"><tspan class="ok">  [MERGED] </tspan><tspan class="val">gaurjin/omna-plugin#221,#210,#201 · Streaming EOF, DST windows &amp; secret tests</tspan></text>
+  <text x="26" y="258" class="mono"><tspan class="accent">  [HEALED] </tspan><tspan class="val">KubePulse · Real OOMKilled pod in kind -&gt; Kafka -&gt; Guardrails -&gt; PR -&gt; Argo CD</tspan></text>
+  <text x="26" y="280" class="mono"><tspan class="warn">  [QUIRK]  </tspan><tspan class="val">Switches to C++ at the first mention of Dynamic Programming (CF Peak: 1471)</tspan></text>
+
+  <text x="26" y="302" class="mono prompt">$ </text>
+  <rect x="44" y="290" width="8" height="14" class="cursor" />
+</svg>
