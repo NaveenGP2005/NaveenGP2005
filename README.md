@@ -6,7 +6,7 @@
 
 <p align="center">
   <strong>Software Engineer · Cloud-Native &amp; Backend Engineering · AI/ML · Open Source</strong><br />
-  <sub>B.E. CSE (AI &amp; ML), Ramaiah Institute of Technology, Bengaluru · 7th Semester · 9.53 CGPA</sub>
+  <sub>B.E. CSE (AI &amp; ML), Ramaiah Institute of Technology, Bengaluru </sub>
 </p>
 
 <p align="center">
