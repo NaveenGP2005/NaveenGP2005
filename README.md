@@ -24,25 +24,6 @@ If you're looking for my CGPA and a wall of 45 skill badges—that's what my res
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=NaveenGP2005&theme=github-compact&area=true&hide_border=true" alt="31-Day Commit Activity Graph" width="100%" />
 </div>
 
----
-
-### Oddly Specific Bugs I Fixed in Other People's Code
-
-- Stopped OpenAI streaming from silently eating tool-call arguments at EOF—and fixed a prefix bug where finishing `choice 1` accidentally mugged `choice 10` → [`omna-plugin#221`](https://github.com/gaurjin/omna-plugin/pull/221)
-- Taught a CLI reporting tool that Daylight Saving Time exists and "last N days" starts at midnight, not whenever you ran the script → [`omna-plugin#210`](https://github.com/gaurjin/omna-plugin/pull/210)
-- Added 6 paranoid security tests for mid-placeholder SSE stream splits without changing a single line of app code → [`omna-plugin#201`](https://github.com/gaurjin/omna-plugin/pull/201)
-- Built a vendor-neutral object storage spec across S3, GCS, and Azure Blob and lived to tell the tale after **36 review comments** → [`extensions#122`](https://github.com/runtimeconditions/extensions/pull/122)
-
----
-
-### Things I Built Because I Wanted to See How They Break
-
-- **[KubePulse](https://github.com/NaveenGP2005/KubePulse)** — Local `kind` + Kafka + Argo CD self-healing loop where an LLM diagnoses real `OOMKilled` pods, gets checked by 5 deterministic guardrails, and opens a GitHub PR—because letting AI run `kubectl patch` directly is how you ruin a weekend.
-- **[GitOps-iac](https://github.com/NaveenGP2005/GitOps-iac) + [GitOps-action-SrcCode](https://github.com/NaveenGP2005/GitOps-action-SrcCode)** — Two-repo AWS EKS Terraform + Java Spring CI/CD pipeline. Runs a single NAT Gateway because I'm a student, not Jeff Bezos.
-- **[Stock Market Lakehouse & Aegis](https://github.com/NaveenGP2005/stockMarket-data-eng)** — S3 → PySpark → Snowflake → dbt medallion pipeline wired into a local LangGraph + Ollama agent that writes SQL and fixes its own queries when they crash.
-- **[AR Library Book Finder](https://github.com/NaveenGP2005/ARVR-Indoor-Navigation-Book-Finder)** — Point an Android phone at a floor marker and let Unity NavMesh walk you straight to the bookshelf.
-
----
 
 ### Known Side Effects
 
